@@ -5,7 +5,7 @@ tool:
   repo_url: https://github.com
   tool_homepage: https://example.com
   documentation_url: https://example.com
-  tool_type: Test
+  tool_type: Library
 
 llm:
   usesLlm: true
